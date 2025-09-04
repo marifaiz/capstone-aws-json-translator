@@ -1,0 +1,9 @@
+{
+  "source_language": "en",
+  "target_language": "fr",
+  "texts": [
+    "Hello, how are you?",
+    "This is a capstone project.",
+    "We are testing AWS Translate."
+  ]
+}

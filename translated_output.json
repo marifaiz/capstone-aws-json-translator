@@ -1,0 +1,15 @@
+{
+  "source_language": "en",
+  "target_language": "fr",
+  "original_texts": [
+    "Hello, how are you?",
+    "This is a capstone project.",
+    "We are testing AWS Translate."
+  ],
+  "translated_texts": [
+    "Bonjour, comment allez-vous ?",
+    "Il s'agit d'un projet phare.",
+    "Nous testons AWS Translate."
+  ],
+  "timestamp": "2025-09-03T19:07:20.344967"
+}
